@@ -1,40 +1,32 @@
-✈️ Itinerary-Maker.io
-Itinerary-Maker.io is a sleek, responsive web application that allows users to generate personalized travel itineraries based on destination, travel dates, group size, and transportation preference — all within a stylish, interactive frontend.
+# Itinerary-Maker.io
 
-🔧 Tech Stack
-HTML5 + CSS3 — Markup and custom styling
+A responsive travel-planning web app that generates personalized, multi-day itineraries based on destination, travel dates, group size, and transportation preference.
 
-JavaScript — Form interactivity and dynamic behavior
+**Backend:** [itinerary-backend](https://github.com/Abbas-Lokhandwala/itinerary-backend)
 
-Bootstrap 4 — Responsive layout and components
+## Features
+- Interactive itinerary builder (destination, dates, adults/children, transport)
+- Trending-destination carousel with one-click autofill
+- Day-by-day plans with morning / afternoon / evening activities
+- Destination imagery and a travel-news section
 
-Tooplate Template — Base theme (Level 2095)
+## Tech stack
+- **Frontend:** HTML5, CSS3, JavaScript, Bootstrap 4, jQuery, Slick Carousel, Datepicker.js
+- **Backend:** Node.js + Express (separate repo, linked above)
+- **APIs:** OpenAI API for itinerary generation, Unsplash API for destination images
+- Base theme: Tooplate Level 2095
 
-Datepicker.js — Custom date picker functionality
+## Run locally
+Open `index.html` in a browser, or serve the folder:
+```bash
+npx serve .
+```
+AI itinerary generation requires the itinerary-backend service to be running.
 
-jQuery + Slick Carousel — Smooth animations and sliding destination cards
-
-🚀 Features
-Interactive Itinerary Builder
-Users can input their destination, dates, number of adults/children, and preferred transport to generate a personalized plan.
-
-Trending Destinations & Smart Autofill
-Carousel and quick-fill options allow users to auto-set destinations with one click.
-
-Dynamic Travel News
-A section styled to showcase up-to-date global travel news with expand/collapse animations.
-
-📁 Project Structure
-.
-├── index.html             # Main landing page
-├── css/
-│   ├── bootstrap.min.css
-│   ├── datepicker.css
-│   ├── tooplate-style.css
-├── img/                   # Images and icons (logo, destinations, news)
-├── js/
-│   ├── bootstrap.min.js
-│   ├── datepicker.min.js
-│   ├── jquery-1.11.3.min.js
-│   ├── popper.min.js
-│   └── singlePageNav.min.js
+## Project structure
+```
+index.html   # Main page
+css/         # Bootstrap, datepicker, and theme styles
+js/          # jQuery, Bootstrap, carousel, and app logic
+img/         # Destination and UI images
+```
